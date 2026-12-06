@@ -2427,3 +2427,6 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .place-status.closed{background:#eef2f6;color:#526174}.campus-status.closed{background:rgba(255,255,255,.14);color:#e3edf7}.hero-count{max-width:240px;line-height:1.5;font-size:15px}.hero-green-row{gap:15px}
 
 .place-address{font-size:12px;line-height:1.5;margin:4px 0;color:#526174;overflow-wrap:anywhere}.campus-card .place-address{color:#e3edf7}
+
+/* Branch photographs and source attribution. */
+.venue-photo{margin:16px 0}.venue-photo img{width:100%;max-height:300px;object-fit:cover;border-radius:12px}.venue-photo figcaption,.menu-source{font-size:12px;line-height:1.6;color:#4b5563}.place-price{overflow-wrap:anywhere}.place-card img,.campus-card img{object-fit:cover}

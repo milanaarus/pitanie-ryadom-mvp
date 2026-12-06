@@ -105,8 +105,33 @@
         55.717575,
         37.793407
       ],
-      "image": "placeholder.svg",
-      "menu": [],
+      "image": "images/roll-x.jpg",
+      "menu": [
+        {
+          "status": "confirmed",
+          "source": "https://yandex.ru/maps/org/roll_x/213405407226/menu/",
+          "checked_at": "2026-12-06",
+          "scope": "delivery",
+          "name": "Шаурма «Обычная», 325 г",
+          "price": 405
+        },
+        {
+          "status": "confirmed",
+          "source": "https://yandex.ru/maps/org/roll_x/213405407226/menu/",
+          "checked_at": "2026-12-06",
+          "scope": "delivery",
+          "name": "Шаурма BBQ, 365 г",
+          "price": 465
+        },
+        {
+          "status": "confirmed",
+          "source": "https://yandex.ru/maps/org/roll_x/213405407226/menu/",
+          "checked_at": "2026-12-06",
+          "scope": "delivery",
+          "name": "Американо, 200 мл",
+          "price": 200
+        }
+      ],
       "features": [],
       "student_discount": {
         "status": "unknown",
@@ -174,15 +199,30 @@
         "checked_at": "2026-11-08"
       },
       "price": {
-        "status": "unknown",
-        "kind": null,
-        "amount": null,
-        "source": null,
-        "checked_at": null
+        "status": "confirmed",
+        "source": "https://yandex.ru/maps/org/roll_x/213405407226/menu/",
+        "checked_at": "2026-12-06",
+        "scope": "delivery",
+        "kind": "item",
+        "amount": 405,
+        "item_name": "Шаурма «Обычная», 325 г"
       },
       "coordinate_source": "https://roll-x-rjazanskij-prospekt.clients.site/",
       "coordinate_checked_at": "2026-11-08",
-      "coordinate_note": "Точка здания или организации по источнику, не точный вход в помещение."
+      "coordinate_note": "Точка здания или организации по источнику, не точный вход в помещение.",
+      "image_info": {
+        "source": "https://yandex.ru/maps/org/roll_x/213405407226/gallery/",
+        "author": "Никита Ш.",
+        "photo_date": "Декабрь 2023",
+        "checked_at": "2026-12-06",
+        "alt": "Вход в Roll X"
+      },
+      "menu_info": {
+        "source": "https://yandex.ru/maps/org/roll_x/213405407226/menu/",
+        "checked_at": "2026-12-06",
+        "source_updated_label": "7 октября",
+        "note": "Это меню доставки из Яндекс Еды. На месте блюда и цены могут отличаться."
+      }
     },
     {
       "id": 3,
@@ -295,7 +335,7 @@
         55.71627,
         37.791218
       ],
-      "image": "placeholder.svg",
+      "image": "images/chill-pill.jpg",
       "menu": [],
       "features": [],
       "student_discount": {
@@ -326,7 +366,20 @@
       "coordinate_source": "https://yandex.ru/maps/org/chill_pill_kofe/97490758111/",
       "coordinate_checked_at": "2026-11-09",
       "coordinate_note": "Точка организации по Яндекс.Картам; вход в помещение уточняйте на месте.",
-      "maps_url": "https://yandex.ru/maps/org/chill_pill_kofe/97490758111/"
+      "maps_url": "https://yandex.ru/maps/org/chill_pill_kofe/97490758111/",
+      "image_info": {
+        "source": "https://yandex.ru/maps/org/chill_pill_kofe/97490758111/gallery/",
+        "author": "Шелудько А.",
+        "photo_date": "Ноябрь 2020",
+        "checked_at": "2026-12-06",
+        "alt": "Вход в Чилл Пилл Кофе"
+      },
+      "menu_info": {
+        "source": "https://yandex.ru/maps/org/chill_pill_kofe/97490758111/menu/",
+        "checked_at": "2026-12-06",
+        "source_updated_label": "Давно не обновлялось",
+        "note": "В Яндекс.Картах меню отмечено как давно не обновлявшееся. Актуальные цены уточните в кофейне."
+      }
     },
     {
       "id": 6,
@@ -343,8 +396,33 @@
         55.717112,
         37.791729
       ],
-      "image": "placeholder.svg",
-      "menu": [],
+      "image": "images/kofe-20-21.jpg",
+      "menu": [
+        {
+          "status": "confirmed",
+          "source": "https://yandex.ru/maps/org/kofe_20_21/66938121537/menu/",
+          "checked_at": "2026-12-06",
+          "scope": "venue_menu",
+          "name": "Эспрессо",
+          "price": 150
+        },
+        {
+          "status": "confirmed",
+          "source": "https://yandex.ru/maps/org/kofe_20_21/66938121537/menu/",
+          "checked_at": "2026-12-06",
+          "scope": "venue_menu",
+          "name": "Американо",
+          "price": 220
+        },
+        {
+          "status": "confirmed",
+          "source": "https://yandex.ru/maps/org/kofe_20_21/66938121537/menu/",
+          "checked_at": "2026-12-06",
+          "scope": "venue_menu",
+          "name": "Капучино",
+          "price": 260
+        }
+      ],
       "features": [],
       "student_discount": {
         "status": "unknown",
@@ -365,16 +443,31 @@
       "coordinate_status": "confirmed",
       "schedule": null,
       "price": {
-        "status": "unknown",
-        "kind": null,
-        "amount": null,
-        "source": null,
-        "checked_at": null
+        "status": "confirmed",
+        "source": "https://yandex.ru/maps/org/kofe_20_21/66938121537/menu/",
+        "checked_at": "2026-12-06",
+        "scope": "venue_menu",
+        "kind": "item",
+        "amount": 150,
+        "item_name": "Эспрессо"
       },
       "coordinate_source": "https://yandex.ru/maps/org/kofe_20_21/66938121537/",
       "coordinate_checked_at": "2026-11-09",
       "coordinate_note": "Точка организации по Яндекс.Картам; вход в помещение уточняйте на месте.",
-      "maps_url": "https://yandex.ru/maps/org/kofe_20_21/66938121537/"
+      "maps_url": "https://yandex.ru/maps/org/kofe_20_21/66938121537/",
+      "image_info": {
+        "source": "https://yandex.ru/maps/org/kofe_20_21/66938121537/gallery/",
+        "author": "Кофе 20/21",
+        "photo_date": "Октябрь 2024",
+        "checked_at": "2026-12-06",
+        "alt": "Интерьер Кофе 20/21"
+      },
+      "menu_info": {
+        "source": "https://yandex.ru/maps/org/kofe_20_21/66938121537/menu/",
+        "checked_at": "2026-12-06",
+        "source_updated_label": "14 сентября",
+        "note": "По меню филиала в Яндекс.Картах, источник — представитель организации. Уточните цену на кассе."
+      }
     },
     {
       "id": 7,
