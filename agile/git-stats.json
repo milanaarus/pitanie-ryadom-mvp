@@ -1,17 +1,97 @@
 {
-  "ref": "c8c1043ac5c0b8436da872117039b02870553766",
+  "ref": "bbe31ec2e87dacde9eb62506daa4b84d22404e45",
   "scope": "Коммиты, достижимые из выбранного ref, без приписывания работы участникам без Git-истории",
-  "commit_count": 7,
+  "commit_count": 20,
   "author_count": 1,
   "authors": {
-    "milanaarus": 7
+    "milanaarus": 20
   },
   "days": {
+    "2026-12-06": 3,
+    "2026-11-22": 10,
     "2026-11-09": 2,
     "2026-11-08": 5
   },
-  "tracked_file_count": 8,
+  "tracked_file_count": 32,
   "commits": [
+    {
+      "sha": "bbe31ec2e87dacde9eb62506daa4b84d22404e45",
+      "author": "milanaarus",
+      "date": "2026-12-06T21:09:15+03:00",
+      "subject": "Add regression tests for catalogue, filters, storage, routes and map fallback"
+    },
+    {
+      "sha": "53cee8cce14800ba2091805e4361d80a73900fee",
+      "author": "milanaarus",
+      "date": "2026-12-06T21:08:21+03:00",
+      "subject": "Show sourced branch photos and distinguish menu prices from delivery"
+    },
+    {
+      "sha": "a0b930f300e2990072317d21201ce2ee31ee31a8",
+      "author": "milanaarus",
+      "date": "2026-12-06T21:06:56+03:00",
+      "subject": "Add real branch photographs from Yandex Maps"
+    },
+    {
+      "sha": "3764cce3e3405e87d1ce0992a8254bb4eb1d0bc7",
+      "author": "milanaarus",
+      "date": "2026-11-22T21:46:44+03:00",
+      "subject": "Merge pull request #13 from milanaarus/codex/agile-practicum"
+    },
+    {
+      "sha": "10fd164f7d4694462e3913c86eb19acf1dd070fd",
+      "author": "milanaarus",
+      "date": "2026-11-22T21:45:05+03:00",
+      "subject": "Align Agile snapshot with review status and CI evidence"
+    },
+    {
+      "sha": "a5b63a646fff7fe412d4a412eb5511e05ab5dd29",
+      "author": "milanaarus",
+      "date": "2026-11-22T21:39:22+03:00",
+      "subject": "Add catalogue integrity checks for the MVP"
+    },
+    {
+      "sha": "5bd3dd511f52cd04b091cae9c9e34075014a711e",
+      "author": "milanaarus",
+      "date": "2026-11-22T21:38:45+03:00",
+      "subject": "Add executable catalogue contract tests"
+    },
+    {
+      "sha": "4dc300001a48cfa073ba9ab79ed7c3e788acafa0",
+      "author": "milanaarus",
+      "date": "2026-11-22T21:37:46+03:00",
+      "subject": "Run MVP integrity checks on pushes and pull requests"
+    },
+    {
+      "sha": "11e3baf7b0f133076b457a2a47c9d58488b6ca2e",
+      "author": "milanaarus",
+      "date": "2026-11-22T21:37:09+03:00",
+      "subject": "Add acceptance checklist for pull requests"
+    },
+    {
+      "sha": "b77a3b19eb8c9958f54e154ba053319a6b2d3b80",
+      "author": "milanaarus",
+      "date": "2026-11-22T21:37:07+03:00",
+      "subject": "Add task and bug templates for team work"
+    },
+    {
+      "sha": "66e3cdc1e59bec11439ed6bd8798d7b4a14993e4",
+      "author": "milanaarus",
+      "date": "2026-11-22T21:35:56+03:00",
+      "subject": "Add reproducible Agile and Git report builders"
+    },
+    {
+      "sha": "c527077205e813444ea3707029fca53ac337f687",
+      "author": "milanaarus",
+      "date": "2026-11-22T21:35:09+03:00",
+      "subject": "Add backlog, Kanban, Gantt, team roles and Git evidence"
+    },
+    {
+      "sha": "292f43616e70d78d252d1ce957e850cfbe14e24d",
+      "author": "milanaarus",
+      "date": "2026-11-22T21:29:32+03:00",
+      "subject": "Document team workflow and add MVP check command"
+    },
     {
       "sha": "c8c1043ac5c0b8436da872117039b02870553766",
       "author": "milanaarus",

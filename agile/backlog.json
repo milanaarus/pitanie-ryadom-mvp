@@ -1,11 +1,11 @@
 {
   "project": "Питание рядом: навигатор студента",
-  "snapshot_date": "2026-11-22",
+  "snapshot_date": "2026-12-07",
   "repository": "https://github.com/milanaarus/pitanie-ryadom-mvp",
   "site": "https://pitanie-ryadom-mvp.onrender.com/",
   "project_url": "https://github.com/users/milanaarus/projects/1",
   "baseline_ref": "c8c1043ac5c0b8436da872117039b02870553766",
-  "note": "AG-01…04 восстановлены по истории Git. Их Issues создаются сейчас, не задним числом. AG-05…12 — текущая работа и предложенный план. Оценки в story points предварительные, не часы и не фактическая скорость команды.",
+  "note": "AG-01…04 — первоначальная реализация по истории Git. Срез обновлён 07.12.2026: приложены тестовый отчёт, CI, фото, меню и подтверждённый личный прогон разработчика. Даты AG-05…12 сохраняют первоначальный план, а не фактические трудозатраты; незакрытые критерии перечислены в Issues. Личные результаты остальных участниц ожидаются.",
   "team": [
     {
       "name": "Милана Хафизова",
@@ -15,7 +15,8 @@
     {
       "name": "Вера Лабузова",
       "role": "Тимлид",
-      "responsibility": "Декомпозиция, актуальность канбана, зависимости, проверка изменений и подготовка выпуска."
+      "responsibility": "Декомпозиция, актуальность канбана, зависимости, проверка изменений и подготовка выпуска.",
+      "github": "veralabuzova"
     },
     {
       "name": "Милана Арушанова",
@@ -133,7 +134,10 @@
         "Задачи связаны с GitHub Issues.",
         "Руководитель и тимлид ознакомились с предложенным процессом и приняли его."
       ],
-      "evidence": [],
+      "evidence": [
+        "https://github.com/milanaarus/pitanie-ryadom-mvp/tree/main/agile",
+        "https://github.com/milanaarus/pitanie-ryadom-mvp/tree/main/testing"
+      ],
       "dependencies": [],
       "issue_url": "https://github.com/milanaarus/pitanie-ryadom-mvp/issues/5"
     },
@@ -156,7 +160,9 @@
       ],
       "evidence": [
         "https://github.com/milanaarus/pitanie-ryadom-mvp/actions/runs/45056269748",
-        "https://github.com/milanaarus/pitanie-ryadom-mvp/pull/13"
+        "https://github.com/milanaarus/pitanie-ryadom-mvp/pull/13",
+        "https://github.com/milanaarus/pitanie-ryadom-mvp/actions/runs/47683465830",
+        "https://github.com/milanaarus/pitanie-ryadom-mvp/commit/bbe31ec2e87dacde9eb62506daa4b84d22404e45"
       ],
       "dependencies": [
         "AG-05"
@@ -166,7 +172,7 @@
     {
       "id": "AG-07",
       "title": "Регрессия основных сценариев MVP",
-      "status": "Ready",
+      "status": "In progress",
       "owner": "Мариам Еганян",
       "priority": "P0",
       "points": 5,
@@ -179,7 +185,11 @@
         "Проверен отказ карты, результат записан со средой и датой.",
         "Ошибки оформлены отдельными задачами, повторная проверка зафиксирована."
       ],
-      "evidence": [],
+      "evidence": [
+        "https://github.com/milanaarus/pitanie-ryadom-mvp/blob/main/testing/test-report.docx",
+        "https://github.com/milanaarus/pitanie-ryadom-mvp/blob/main/testing/browser-results.json",
+        "https://github.com/milanaarus/pitanie-ryadom-mvp/blob/main/testing/developer-run-2026-12-07.png"
+      ],
       "dependencies": [
         "AG-06"
       ],
@@ -188,7 +198,7 @@
     {
       "id": "AG-08",
       "title": "Проверить цены выбранных филиалов",
-      "status": "Ready",
+      "status": "In progress",
       "owner": "Милана Хафизова",
       "priority": "P0",
       "points": 5,
@@ -201,7 +211,10 @@
         "Цена кофе не обозначает стоимость обеда.",
         "Мариам проверила соответствие источника филиалу перед переносом данных."
       ],
-      "evidence": [],
+      "evidence": [
+        "https://github.com/milanaarus/pitanie-ryadom-mvp/commit/53cee8cce14800ba2091805e4361d80a73900fee",
+        "https://github.com/milanaarus/pitanie-ryadom-mvp/blob/main/data.json"
+      ],
       "dependencies": [],
       "issue_url": "https://github.com/milanaarus/pitanie-ryadom-mvp/issues/8"
     },
@@ -220,7 +233,9 @@
         "Для подтверждённой акции указаны условия, студбилет, срок, источник и дата.",
         "Отсутствие скидки отмечается только по подтверждению заведения."
       ],
-      "evidence": [],
+      "evidence": [
+        "https://github.com/milanaarus/pitanie-ryadom-mvp/blob/main/tests/mvp-logic.test.cjs"
+      ],
       "dependencies": [],
       "issue_url": "https://github.com/milanaarus/pitanie-ryadom-mvp/issues/9"
     },
@@ -240,7 +255,9 @@
         "Сохранены снимки экрана и сведения о среде.",
         "Исправления проходят повторную проверку."
       ],
-      "evidence": [],
+      "evidence": [
+        "https://github.com/milanaarus/pitanie-ryadom-mvp/blob/main/testing/mobile-390.jpg"
+      ],
       "dependencies": [
         "AG-07"
       ],
@@ -249,7 +266,7 @@
     {
       "id": "AG-11",
       "title": "Фотографии конкретных филиалов",
-      "status": "Backlog",
+      "status": "Ready",
       "owner": "Милана Арушанова",
       "priority": "P2",
       "points": 3,
@@ -261,14 +278,17 @@
         "Записаны автор, источник, разрешение и конкретный филиал.",
         "При отсутствии подходящего фото остаётся нейтральная заглушка."
       ],
-      "evidence": [],
+      "evidence": [
+        "https://github.com/milanaarus/pitanie-ryadom-mvp/commit/a0b930f300e2990072317d21201ce2ee31ee31a8",
+        "https://github.com/milanaarus/pitanie-ryadom-mvp/tree/main/images"
+      ],
       "dependencies": [],
       "issue_url": "https://github.com/milanaarus/pitanie-ryadom-mvp/issues/11"
     },
     {
       "id": "AG-12",
       "title": "Апробация и решение о следующем выпуске",
-      "status": "Backlog",
+      "status": "Ready",
       "owner": "Милана Хафизова",
       "priority": "P1",
       "points": 3,
@@ -281,14 +301,97 @@
         "Собрать обезличенные наблюдения и новые задачи.",
         "Вера и руководитель решают, какие задачи включить в следующий цикл."
       ],
-      "evidence": [],
+      "evidence": [
+        "https://github.com/milanaarus/pitanie-ryadom-mvp/blob/main/testing/test-report.docx"
+      ],
       "dependencies": [
         "AG-07",
         "AG-10"
       ],
       "issue_url": "https://github.com/milanaarus/pitanie-ryadom-mvp/issues/12"
+    },
+    {
+      "id": "QA-DEV",
+      "title": "Поиск, фильтры и сортировка",
+      "status": "Done",
+      "owner": "Милана Арушанова",
+      "priority": "P0",
+      "points": null,
+      "start": "2026-12-07",
+      "end": "2026-12-07",
+      "story": "Как участница команды, хочу самостоятельно показать относящиеся к моей роли проверки и записать результат в GitHub.",
+      "acceptance": [
+        "Опубликованы инструкция, команда запуска и ожидаемый результат.",
+        "Есть личный запуск и подтверждение результата участницы."
+      ],
+      "evidence": [
+        "https://github.com/milanaarus/pitanie-ryadom-mvp/blob/main/testing/developer.md",
+        "https://github.com/milanaarus/pitanie-ryadom-mvp/blob/main/testing/developer-run-2026-12-07.png"
+      ],
+      "dependencies": [],
+      "issue_url": "https://github.com/milanaarus/pitanie-ryadom-mvp/issues/14"
+    },
+    {
+      "id": "QA-TEST",
+      "title": "Данные, бюджет, скидки и отказ карты",
+      "status": "Ready",
+      "owner": "Мариам Еганян",
+      "priority": "P0",
+      "points": null,
+      "start": "2026-12-07",
+      "end": "2026-12-07",
+      "story": "Как участница команды, хочу самостоятельно показать относящиеся к моей роли проверки и записать результат в GitHub.",
+      "acceptance": [
+        "Опубликованы инструкция, команда запуска и ожидаемый результат.",
+        "Есть личный запуск и подтверждение результата участницы."
+      ],
+      "evidence": [
+        "https://github.com/milanaarus/pitanie-ryadom-mvp/blob/main/testing/tester.md"
+      ],
+      "dependencies": [],
+      "issue_url": "https://github.com/milanaarus/pitanie-ryadom-mvp/issues/15"
+    },
+    {
+      "id": "QA-LEAD",
+      "title": "Избранное, сравнение, метки и просмотр изменений",
+      "status": "Ready",
+      "owner": "Вера Лабузова",
+      "priority": "P0",
+      "points": null,
+      "start": "2026-12-07",
+      "end": "2026-12-07",
+      "story": "Как участница команды, хочу самостоятельно показать относящиеся к моей роли проверки и записать результат в GitHub.",
+      "acceptance": [
+        "Опубликованы инструкция, команда запуска и ожидаемый результат.",
+        "Есть личный запуск и подтверждение результата участницы."
+      ],
+      "evidence": [
+        "https://github.com/milanaarus/pitanie-ryadom-mvp/blob/main/testing/teamlead.md"
+      ],
+      "dependencies": [],
+      "issue_url": "https://github.com/milanaarus/pitanie-ryadom-mvp/issues/16"
+    },
+    {
+      "id": "QA-PM",
+      "title": "Маршрут, подписи цен и приёмка MVP",
+      "status": "Ready",
+      "owner": "Милана Хафизова",
+      "priority": "P0",
+      "points": null,
+      "start": "2026-12-07",
+      "end": "2026-12-07",
+      "story": "Как участница команды, хочу самостоятельно показать относящиеся к моей роли проверки и записать результат в GitHub.",
+      "acceptance": [
+        "Опубликованы инструкция, команда запуска и ожидаемый результат.",
+        "Есть личный запуск и подтверждение результата участницы."
+      ],
+      "evidence": [
+        "https://github.com/milanaarus/pitanie-ryadom-mvp/blob/main/testing/manager.md"
+      ],
+      "dependencies": [],
+      "issue_url": "https://github.com/milanaarus/pitanie-ryadom-mvp/issues/17"
     }
   ],
   "pull_request_url": "https://github.com/milanaarus/pitanie-ryadom-mvp/pull/13",
-  "ci_url": "https://github.com/milanaarus/pitanie-ryadom-mvp/actions/runs/45056269748"
+  "ci_url": "https://github.com/milanaarus/pitanie-ryadom-mvp/actions/runs/47683465830"
 }
