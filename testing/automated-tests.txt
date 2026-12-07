@@ -1,0 +1,27 @@
+✔ data.js and data.json contain the same catalogue (7.3105ms)
+✔ active places have unique IDs and traceable addresses (0.3027ms)
+✔ map points contain valid latitude and longitude (0.1446ms)
+✔ closed places are excluded from the active catalogue (0.1011ms)
+✔ confirmed prices and menu items require evidence (0.1346ms)
+✔ discount statements require the appropriate evidence (0.0931ms)
+✔ branch photographs have local files and source attribution (0.7483ms)
+✔ L01: search by name/address ignores letter case and handles empty results (18.9094ms)
+✔ L02: search and favourites filter work together (1.9455ms)
+✔ L03: budget filter accepts a verified meal, not coffee or average bill (1.549ms)
+✔ L04: discount filter excludes unknown, absent and expired offers (2.2202ms)
+✔ L05: hours use Moscow time and preserve unknown schedules (1.263ms)
+✔ L06: favourites survive reload and bad or unavailable storage (6.1791ms)
+✔ L07: comparison requires two items and limits selection to three (4.1966ms)
+✔ L08: sorting uses names and puts unknown prices after verified prices (1.73ms)
+✔ L09: route contains selected address and pedestrian mode (0.8118ms)
+✔ L10: map markers follow filtered places and open the correct card (2.1172ms)
+✔ L11: missing map key shows an error while catalogue still works (2.4924ms)
+✔ L12: labels separate average bill/minimum price and CSV escapes formulas (0.9712ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 134.9301

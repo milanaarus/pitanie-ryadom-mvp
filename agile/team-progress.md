@@ -1,0 +1,12 @@
+# Работа четырёх участниц — срез 07.12.2026
+
+| Участница | Ответственность | Задачи и подтверждения | Текущее состояние |
+| --- | --- | --- | --- |
+| Милана Арушанова, @milanaarus | Разработка, публикация, поиск и сортировка | [QA-DEV #14](https://github.com/milanaarus/pitanie-ryadom-mvp/issues/14), [19 пройденных тестов](../testing/developer-run-2026-12-07.png), [тесты](../tests/mvp-logic.test.cjs) | Код, фото, два меню и тесты опубликованы; личный запуск подтверждён. |
+| Мариам Еганян | Тестирование данных, фильтров, расписания и отказа карты | [QA-TEST #15](https://github.com/milanaarus/pitanie-ryadom-mvp/issues/15), [инструкция](../testing/tester.md), [AG-07](https://github.com/milanaarus/pitanie-ryadom-mvp/issues/7), [AG-10](https://github.com/milanaarus/pitanie-ryadom-mvp/issues/10) | Сценарии и общий отчёт подготовлены; личный прогон и дополнительные мобильные проверки ожидаются. |
+| Вера Лабузова, @veralabuzova | Техническая приёмка и актуальность доски | [QA-LEAD #16](https://github.com/milanaarus/pitanie-ryadom-mvp/issues/16), [инструкция](../testing/teamlead.md), [AG-05](https://github.com/milanaarus/pitanie-ryadom-mvp/issues/5), [AG-06](https://github.com/milanaarus/pitanie-ryadom-mvp/issues/6) | Есть CI, критерии и материалы для просмотра; личная проверка и решение ожидаются. |
+| Милана Хафизова | Приёмка учебного выпуска, данные и следующие приоритеты | [QA-PM #17](https://github.com/milanaarus/pitanie-ryadom-mvp/issues/17), [инструкция](../testing/manager.md), [AG-08](https://github.com/milanaarus/pitanie-ryadom-mvp/issues/8), [AG-09](https://github.com/milanaarus/pitanie-ryadom-mvp/issues/9), [AG-12](https://github.com/milanaarus/pitanie-ryadom-mvp/issues/12) | Три филиала исследованы, два меню опубликованы; личное решение по выпуску и расширенная апробация ожидаются. |
+
+Файлы и задачи опубликованы из аккаунта milanaarus. Указанная ответственность не является заявлением о коммите от другого аккаунта. После личного запуска участница добавляет свой результат в Issue и может дополнить протокол через Pull Request.
+
+Статистика GitHub показывает фактические коммиты и действия аккаунтов за выбранный период. Профиль Веры veralabuzova найден, но в списке доступных Assignees пока отсутствует. Профиль Мариам по присланному адресу не открылся; логин руководителя ожидается. Ответственные указаны по именам; назначения аккаунтов будут добавлены после получения точных логинов и проверки доступности назначения.
