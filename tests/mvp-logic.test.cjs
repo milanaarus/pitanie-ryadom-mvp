@@ -94,7 +94,7 @@ test('L11: missing map key shows an error while catalogue still works',async()=>
 test('L12: labels separate average bill/minimum price and CSV escapes formulas',()=>{
  const x=setup();assert.match(x.run("priceLabel({price:{status:'confirmed',kind:'average',amount:500,source:'https://example.test',checked_at:'2026-12-06'}})"),/^Средний чек/);
  assert.match(x.run("priceLabel({price:{status:'confirmed',kind:'minimum',amount:100,source:'https://example.test',checked_at:'2026-12-06'}})"),/^От/);
- assert.equal(x.run("priceLabel({price:{status:'confirmed',kind:'meal',amount:100,source:null,checked_at:null}})"),'Цены уточняются');
+ assert.equal(x.run("priceLabel({price:{status:'confirmed',kind:'meal',amount:100,source:null,checked_at:null}})"),'Цены уточняются');assert.equal(x.run("priceLabel({price:{status:'confirmed',kind:'item',amount:100,source:'https://example.test',checked_at:'2000-01-01',valid_until:'2000-01-02'}})"),'Цены уточняются');
  assert.match(x.run("priceLabel(allPlaces.find(p=>p.id===3))"),/^ЛанчБаскет 5 за 250: 250/);assert.equal(x.run("priceLabel(allPlaces.find(p=>p.id===6))"),'Цены уточняются');assert.match(x.run("priceLabel({price:{status:'confirmed',kind:'item',amount:405,scope:'delivery',source:'https://example.test',checked_at:'2026-12-20'}})"),/^В доставке: 405/);
  assert.equal(x.run("esc('<script>')"),'&lt;script&gt;');assert.equal(x.run("sourceLink('javascript:alert(1)','Источник')"),'');assert.equal(x.run("csv('=2+2')"),'"\'=2+2"');
 });
