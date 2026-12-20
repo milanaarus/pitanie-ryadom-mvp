@@ -15,7 +15,7 @@ window.PITANIE_DATA = {
         55.718282,
         37.7956136
       ],
-      "image": "placeholder.svg",
+      "image": "images/illustration-coffee.jpg",
       "menu": [],
       "features": [],
       "inCampus": true,
@@ -88,7 +88,25 @@ window.PITANIE_DATA = {
       },
       "coordinate_source": "https://cofix.global/ru-ru/locations/moscow/",
       "coordinate_checked_at": "2026-11-08",
-      "coordinate_note": "Точка здания или организации по источнику, не точный вход в помещение."
+      "coordinate_note": "Точка здания или организации по источнику, не точный вход в помещение.",
+      "image_info": {
+        "source": "https://unsplash.com/photos/cup-of-coffee-keTvQFtMYuc",
+        "author": "Nathan Dumlao",
+        "photo_date": "2018-03-24",
+        "license": "https://unsplash.com/license",
+        "kind": "illustration",
+        "checked_at": "2026-12-20",
+        "alt": "Иллюстрация: кофе",
+        "note": "Общее фото еды. Не изображает это заведение или его меню."
+      },
+      "delivery": {
+        "status": "unknown",
+        "scope": null,
+        "source": null,
+        "checked_at": null,
+        "order_url": null,
+        "note": "Возможность доставки из этого места пока не подтверждена."
+      }
     },
     {
       "id": 2,
@@ -106,32 +124,7 @@ window.PITANIE_DATA = {
         37.793407
       ],
       "image": "images/roll-x.jpg",
-      "menu": [
-        {
-          "status": "confirmed",
-          "source": "https://yandex.ru/maps/org/roll_x/213405407226/menu/",
-          "checked_at": "2026-12-06",
-          "scope": "delivery",
-          "name": "Шаурма «Обычная», 325 г",
-          "price": 405
-        },
-        {
-          "status": "confirmed",
-          "source": "https://yandex.ru/maps/org/roll_x/213405407226/menu/",
-          "checked_at": "2026-12-06",
-          "scope": "delivery",
-          "name": "Шаурма BBQ, 365 г",
-          "price": 465
-        },
-        {
-          "status": "confirmed",
-          "source": "https://yandex.ru/maps/org/roll_x/213405407226/menu/",
-          "checked_at": "2026-12-06",
-          "scope": "delivery",
-          "name": "Американо, 200 мл",
-          "price": 200
-        }
-      ],
+      "menu": [],
       "features": [],
       "student_discount": {
         "status": "unknown",
@@ -144,7 +137,7 @@ window.PITANIE_DATA = {
       "category": "Быстрое питание",
       "verification": {
         "status": "confirmed",
-        "checked_at": "2026-11-08",
+        "checked_at": "2026-12-20",
         "source": "https://roll-x-rjazanskij-prospekt.clients.site/",
         "source_label": "Сайт заведения в Яндекс Бизнесе"
       },
@@ -196,16 +189,14 @@ window.PITANIE_DATA = {
           ]
         },
         "source": "https://roll-x-rjazanskij-prospekt.clients.site/",
-        "checked_at": "2026-11-08"
+        "checked_at": "2026-12-20"
       },
       "price": {
-        "status": "confirmed",
-        "source": "https://yandex.ru/maps/org/roll_x/213405407226/menu/",
-        "checked_at": "2026-12-06",
-        "scope": "delivery",
-        "kind": "item",
-        "amount": 405,
-        "item_name": "Шаурма «Обычная», 325 г"
+        "status": "unknown",
+        "kind": null,
+        "amount": null,
+        "source": null,
+        "checked_at": null
       },
       "coordinate_source": "https://roll-x-rjazanskij-prospekt.clients.site/",
       "coordinate_checked_at": "2026-11-08",
@@ -215,13 +206,29 @@ window.PITANIE_DATA = {
         "author": "Никита Ш.",
         "photo_date": "Декабрь 2023",
         "checked_at": "2026-12-06",
-        "alt": "Вход в Roll X"
+        "alt": "Вход в Roll X",
+        "kind": "branch"
       },
       "menu_info": {
         "source": "https://yandex.ru/maps/org/roll_x/213405407226/menu/",
-        "checked_at": "2026-12-06",
-        "source_updated_label": "7 октября",
-        "note": "Это меню доставки из Яндекс Еды. На месте блюда и цены могут отличаться."
+        "checked_at": "2026-12-20",
+        "source_updated_label": "Давно не обновлялось",
+        "note": "В живой карточке Яндекс.Карт меню помечено как давно не обновлявшееся. Цены не публикуем как актуальные. Поисковая копия страницы отличается от живой карточки."
+      },
+      "delivery": {
+        "status": "confirmed",
+        "scope": "branch",
+        "source": "https://roll-x-rjazanskij-prospekt.clients.site/",
+        "checked_at": "2026-12-20",
+        "order_url": "https://yandex.ru/maps/org/roll_x/213405407226/",
+        "button_label": "Контакты доставки в Яндекс.Картах",
+        "note": "Доставка указана у филиала. Актуальное меню и способ заказа уточните по контактам в Яндекс.Картах. Зона и стоимость зависят от адреса."
+      },
+      "rating_info": {
+        "value": 4.8,
+        "source": "https://roll-x-rjazanskij-prospekt.clients.site/",
+        "checked_at": "2026-12-20",
+        "note": "Снимок опубликованного рейтинга. Текущий рейтинг смотрите в источнике."
       }
     },
     {
@@ -234,13 +241,50 @@ window.PITANIE_DATA = {
       "distance": null,
       "walk_time": null,
       "address": "Москва, Рязанский проспект, 75, корп. 3",
-      "hours": null,
+      "hours": "Круглосуточно",
       "coords": [
         55.717458,
         37.793879
       ],
-      "image": "placeholder.svg",
-      "menu": [],
+      "image": "images/illustration-burger.jpg",
+      "menu": [
+        {
+          "name": "ЛанчБаскет 5 за 250",
+          "price": 250,
+          "status": "confirmed",
+          "source": "https://yandex.ru/maps/org/rostic_s/1395887775/menu/",
+          "checked_at": "2026-12-20",
+          "scope": "published_menu",
+          "food_type": "food"
+        },
+        {
+          "name": "ЛанчБаскет 5 за 300",
+          "price": 300,
+          "status": "confirmed",
+          "source": "https://yandex.ru/maps/org/rostic_s/1395887775/menu/",
+          "checked_at": "2026-12-20",
+          "scope": "published_menu",
+          "food_type": "food"
+        },
+        {
+          "name": "Комбо 6 Наггетсов",
+          "price": 333,
+          "status": "confirmed",
+          "source": "https://yandex.ru/maps/org/rostic_s/1395887775/menu/",
+          "checked_at": "2026-12-20",
+          "scope": "published_menu",
+          "food_type": "food"
+        },
+        {
+          "name": "Комбо с Шефбургером",
+          "price": 395,
+          "status": "confirmed",
+          "source": "https://yandex.ru/maps/org/rostic_s/1395887775/menu/",
+          "checked_at": "2026-12-20",
+          "scope": "published_menu",
+          "food_type": "food"
+        }
+      ],
       "features": [],
       "student_discount": {
         "status": "unknown",
@@ -253,24 +297,105 @@ window.PITANIE_DATA = {
       "category": "Рестораны",
       "verification": {
         "status": "confirmed",
-        "checked_at": "2026-11-09",
+        "checked_at": "2026-12-20",
         "source": "https://yandex.ru/maps/org/rostic_s/1395887775/",
         "source_label": "Яндекс.Карты — карточка конкретного филиала"
       },
       "original_address": "Рязанский проспект, 75",
       "coordinate_status": "confirmed",
-      "schedule": null,
+      "schedule": {
+        "days": {
+          "0": [
+            [
+              "00:00",
+              "24:00"
+            ]
+          ],
+          "1": [
+            [
+              "00:00",
+              "24:00"
+            ]
+          ],
+          "2": [
+            [
+              "00:00",
+              "24:00"
+            ]
+          ],
+          "3": [
+            [
+              "00:00",
+              "24:00"
+            ]
+          ],
+          "4": [
+            [
+              "00:00",
+              "24:00"
+            ]
+          ],
+          "5": [
+            [
+              "00:00",
+              "24:00"
+            ]
+          ],
+          "6": [
+            [
+              "00:00",
+              "24:00"
+            ]
+          ]
+        },
+        "source": "https://yandex.ru/maps/org/rostic_s/1395887775/",
+        "checked_at": "2026-12-20"
+      },
       "price": {
-        "status": "unknown",
-        "kind": null,
-        "amount": null,
-        "source": null,
-        "checked_at": null
+        "status": "confirmed",
+        "kind": "meal",
+        "amount": 250,
+        "item_name": "ЛанчБаскет 5 за 250",
+        "food_type": "food",
+        "scope": "published_menu",
+        "source": "https://yandex.ru/maps/org/rostic_s/1395887775/menu/",
+        "checked_at": "2026-12-20"
       },
       "coordinate_source": "https://yandex.ru/maps/org/rostic_s/1395887775/",
       "coordinate_checked_at": "2026-11-09",
       "coordinate_note": "Точка организации по Яндекс.Картам; вход в помещение уточняйте на месте.",
-      "maps_url": "https://yandex.ru/maps/org/rostic_s/1395887775/"
+      "maps_url": "https://yandex.ru/maps/org/rostic_s/1395887775/",
+      "image_info": {
+        "source": "https://unsplash.com/photos/hamburger-with-patty-uhgJYtrO3fY",
+        "author": "amirali mirhashemian",
+        "photo_date": "2019-12-20",
+        "license": "https://unsplash.com/license",
+        "kind": "illustration",
+        "checked_at": "2026-12-20",
+        "alt": "Иллюстрация: бургер",
+        "note": "Общее фото еды. Не изображает блюдо этого заведения."
+      },
+      "delivery": {
+        "status": "confirmed",
+        "scope": "branch",
+        "source": "https://yandex.ru/maps/org/rostic_s/1395887775/",
+        "checked_at": "2026-12-20",
+        "order_url": "https://order.rostics.ru/",
+        "button_label": "Перейти в сервис Rostic’s",
+        "note": "Филиал отмечает доставку в Яндекс.Картах. В официальном сервисе сначала укажите адрес и проверьте доступный ресторан."
+      },
+      "menu_info": {
+        "source": "https://yandex.ru/maps/org/rostic_s/1395887775/menu/",
+        "checked_at": "2026-12-20",
+        "source_updated_label": "Источник: Поинтер. Дата обновления не указана",
+        "note": "Цены из живой карточки меню конкретного филиала. Наличие позиций, состав и итоговую стоимость проверьте перед покупкой. Суммы относятся к названным наборам, а не к среднему чеку."
+      },
+      "rating_info": {
+        "value": 4.2,
+        "source": "https://yandex.ru/maps/org/rostic_s/1395887775/",
+        "checked_at": "2026-12-20",
+        "note": "Снимок опубликованного рейтинга. Текущий рейтинг смотрите в источнике."
+      }
     },
     {
       "id": 4,
@@ -282,12 +407,12 @@ window.PITANIE_DATA = {
       "distance": null,
       "walk_time": null,
       "address": "Москва, Рязанский проспект, 75Б, стр. 2, этаж 1",
-      "hours": null,
+      "hours": "Ежедневно 08:00–22:00",
       "coords": [
         55.717924,
         37.793292
       ],
-      "image": "placeholder.svg",
+      "image": "images/illustration-market.jpg",
       "menu": [],
       "features": [],
       "student_discount": {
@@ -301,13 +426,60 @@ window.PITANIE_DATA = {
       "category": "Магазины",
       "verification": {
         "status": "confirmed",
-        "checked_at": "2026-11-09",
-        "source": "https://yandex.ru/maps/org/vkusvill/1381368558/",
-        "source_label": "Яндекс.Карты — карточка конкретного филиала"
+        "checked_at": "2026-12-20",
+        "source": "https://vkusvill.ru/shops/?shop_id=3392",
+        "source_label": "Официальная страница магазина ВкусВилл"
       },
       "original_address": "4-й Вешняковский проезд, 4",
       "coordinate_status": "confirmed",
-      "schedule": null,
+      "schedule": {
+        "days": {
+          "0": [
+            [
+              "08:00",
+              "22:00"
+            ]
+          ],
+          "1": [
+            [
+              "08:00",
+              "22:00"
+            ]
+          ],
+          "2": [
+            [
+              "08:00",
+              "22:00"
+            ]
+          ],
+          "3": [
+            [
+              "08:00",
+              "22:00"
+            ]
+          ],
+          "4": [
+            [
+              "08:00",
+              "22:00"
+            ]
+          ],
+          "5": [
+            [
+              "08:00",
+              "22:00"
+            ]
+          ],
+          "6": [
+            [
+              "08:00",
+              "22:00"
+            ]
+          ]
+        },
+        "source": "https://vkusvill.ru/shops/?shop_id=3392",
+        "checked_at": "2026-12-20"
+      },
       "price": {
         "status": "unknown",
         "kind": null,
@@ -318,7 +490,26 @@ window.PITANIE_DATA = {
       "coordinate_source": "https://yandex.ru/maps/org/vkusvill/1381368558/",
       "coordinate_checked_at": "2026-11-09",
       "coordinate_note": "Точка организации по Яндекс.Картам; вход в помещение уточняйте на месте.",
-      "maps_url": "https://yandex.ru/maps/org/vkusvill/1381368558/"
+      "maps_url": "https://yandex.ru/maps/org/vkusvill/1381368558/",
+      "image_info": {
+        "source": "https://unsplash.com/photos/vegetables-and-fruits-s285sDw5Ikc",
+        "author": "Iñigo De la Maza",
+        "photo_date": "2019-05-14",
+        "license": "https://unsplash.com/license",
+        "kind": "illustration",
+        "checked_at": "2026-12-20",
+        "alt": "Иллюстрация: продукты на прилавке",
+        "note": "Общее фото еды. Не изображает это заведение или его меню."
+      },
+      "delivery": {
+        "status": "confirmed",
+        "scope": "network",
+        "source": "https://vkusvill.ru/dostavka/",
+        "checked_at": "2026-12-20",
+        "order_url": "https://vkusvill.ru/goods/gotovaya-eda/",
+        "button_label": "Готовая еда во ВкусВилле",
+        "note": "Доставка сервиса ВкусВилл. Магазин для сборки и доступность готовой еды определяются вашим адресом, а не выбранной точкой на карте."
+      }
     },
     {
       "id": 5,
@@ -372,13 +563,22 @@ window.PITANIE_DATA = {
         "author": "Шелудько А.",
         "photo_date": "Ноябрь 2020",
         "checked_at": "2026-12-06",
-        "alt": "Вход в Чилл Пилл Кофе"
+        "alt": "Вход в Чилл Пилл Кофе",
+        "kind": "branch"
       },
       "menu_info": {
         "source": "https://yandex.ru/maps/org/chill_pill_kofe/97490758111/menu/",
         "checked_at": "2026-12-06",
         "source_updated_label": "Давно не обновлялось",
         "note": "В Яндекс.Картах меню отмечено как давно не обновлявшееся. Актуальные цены уточните в кофейне."
+      },
+      "delivery": {
+        "status": "unknown",
+        "scope": null,
+        "source": null,
+        "checked_at": null,
+        "order_url": null,
+        "note": "Возможность доставки из этого места пока не подтверждена."
       }
     },
     {
@@ -397,32 +597,7 @@ window.PITANIE_DATA = {
         37.791729
       ],
       "image": "images/kofe-20-21.jpg",
-      "menu": [
-        {
-          "status": "confirmed",
-          "source": "https://yandex.ru/maps/org/kofe_20_21/66938121537/menu/",
-          "checked_at": "2026-12-06",
-          "scope": "venue_menu",
-          "name": "Эспрессо",
-          "price": 150
-        },
-        {
-          "status": "confirmed",
-          "source": "https://yandex.ru/maps/org/kofe_20_21/66938121537/menu/",
-          "checked_at": "2026-12-06",
-          "scope": "venue_menu",
-          "name": "Американо",
-          "price": 220
-        },
-        {
-          "status": "confirmed",
-          "source": "https://yandex.ru/maps/org/kofe_20_21/66938121537/menu/",
-          "checked_at": "2026-12-06",
-          "scope": "venue_menu",
-          "name": "Капучино",
-          "price": 260
-        }
-      ],
+      "menu": [],
       "features": [],
       "student_discount": {
         "status": "unknown",
@@ -443,13 +618,11 @@ window.PITANIE_DATA = {
       "coordinate_status": "confirmed",
       "schedule": null,
       "price": {
-        "status": "confirmed",
-        "source": "https://yandex.ru/maps/org/kofe_20_21/66938121537/menu/",
-        "checked_at": "2026-12-06",
-        "scope": "venue_menu",
-        "kind": "item",
-        "amount": 150,
-        "item_name": "Эспрессо"
+        "status": "unknown",
+        "kind": null,
+        "amount": null,
+        "source": null,
+        "checked_at": null
       },
       "coordinate_source": "https://yandex.ru/maps/org/kofe_20_21/66938121537/",
       "coordinate_checked_at": "2026-11-09",
@@ -460,13 +633,28 @@ window.PITANIE_DATA = {
         "author": "Кофе 20/21",
         "photo_date": "Октябрь 2024",
         "checked_at": "2026-12-06",
-        "alt": "Интерьер Кофе 20/21"
+        "alt": "Интерьер Кофе 20/21",
+        "kind": "branch"
       },
       "menu_info": {
         "source": "https://yandex.ru/maps/org/kofe_20_21/66938121537/menu/",
-        "checked_at": "2026-12-06",
-        "source_updated_label": "14 сентября",
-        "note": "По меню филиала в Яндекс.Картах, источник — представитель организации. Уточните цену на кассе."
+        "checked_at": "2026-12-20",
+        "source_updated_label": "Давно не обновлялось",
+        "note": "В живой карточке Яндекс.Карт меню помечено как давно не обновлявшееся. Цены не публикуем как актуальные. Поисковая копия страницы отличается от живой карточки."
+      },
+      "delivery": {
+        "status": "unknown",
+        "scope": null,
+        "source": null,
+        "checked_at": null,
+        "order_url": null,
+        "note": "Возможность доставки из этого места пока не подтверждена."
+      },
+      "rating_info": {
+        "value": 5.0,
+        "source": "https://yandex.ru/maps/org/kofe_20_21/66938121537/",
+        "checked_at": "2026-12-20",
+        "note": "Снимок опубликованного рейтинга. Текущий рейтинг смотрите в источнике."
       }
     },
     {
@@ -484,7 +672,7 @@ window.PITANIE_DATA = {
         55.716927,
         37.794073
       ],
-      "image": "placeholder.svg",
+      "image": "images/illustration-cafe.jpg",
       "menu": [],
       "features": [],
       "student_discount": {
@@ -515,7 +703,25 @@ window.PITANIE_DATA = {
       "coordinate_source": "https://yandex.ru/maps/org/chaykhana_aura/20073585592/",
       "coordinate_checked_at": "2026-11-09",
       "coordinate_note": "Точка организации по Яндекс.Картам; вход в помещение уточняйте на месте.",
-      "maps_url": "https://yandex.ru/maps/org/chaykhana_aura/20073585592/"
+      "maps_url": "https://yandex.ru/maps/org/chaykhana_aura/20073585592/",
+      "image_info": {
+        "source": "https://unsplash.com/photos/interior-of-a-coffee-shop-tKN1WXrzQ3s",
+        "author": "daan evers",
+        "photo_date": "2019-04-01",
+        "license": "https://unsplash.com/license",
+        "kind": "illustration",
+        "checked_at": "2026-12-20",
+        "alt": "Иллюстрация: интерьер кафе",
+        "note": "Общее фото. Не изображает это заведение или его меню."
+      },
+      "delivery": {
+        "status": "unknown",
+        "scope": null,
+        "source": null,
+        "checked_at": null,
+        "order_url": null,
+        "note": "Возможность доставки из этого места пока не подтверждена."
+      }
     },
     {
       "id": 9,
@@ -527,12 +733,12 @@ window.PITANIE_DATA = {
       "distance": null,
       "walk_time": null,
       "address": "Москва, 1-я Новокузьминская улица, 21, корп. 2",
-      "hours": null,
+      "hours": "Круглосуточно",
       "coords": [
         55.715388,
         37.793059
       ],
-      "image": "placeholder.svg",
+      "image": "images/illustration-shawarma.jpg",
       "menu": [],
       "features": [],
       "student_discount": {
@@ -546,13 +752,60 @@ window.PITANIE_DATA = {
       "category": "Рестораны",
       "verification": {
         "status": "confirmed",
-        "checked_at": "2026-11-09",
+        "checked_at": "2026-12-20",
         "source": "https://yandex.ru/maps/org/shavarm_ye/206749096843/",
         "source_label": "Яндекс.Карты — карточка конкретного филиала"
       },
       "original_address": "1-я Новокузьминская улица, 21к2",
       "coordinate_status": "confirmed",
-      "schedule": null,
+      "schedule": {
+        "days": {
+          "0": [
+            [
+              "00:00",
+              "24:00"
+            ]
+          ],
+          "1": [
+            [
+              "00:00",
+              "24:00"
+            ]
+          ],
+          "2": [
+            [
+              "00:00",
+              "24:00"
+            ]
+          ],
+          "3": [
+            [
+              "00:00",
+              "24:00"
+            ]
+          ],
+          "4": [
+            [
+              "00:00",
+              "24:00"
+            ]
+          ],
+          "5": [
+            [
+              "00:00",
+              "24:00"
+            ]
+          ],
+          "6": [
+            [
+              "00:00",
+              "24:00"
+            ]
+          ]
+        },
+        "source": "https://yandex.ru/maps/org/shavarm_ye/206749096843/",
+        "checked_at": "2026-12-20"
+      },
       "price": {
         "status": "unknown",
         "kind": null,
@@ -563,7 +816,38 @@ window.PITANIE_DATA = {
       "coordinate_source": "https://yandex.ru/maps/org/shavarm_ye/206749096843/",
       "coordinate_checked_at": "2026-11-09",
       "coordinate_note": "Точка организации по Яндекс.Картам; вход в помещение уточняйте на месте.",
-      "maps_url": "https://yandex.ru/maps/org/shavarm_ye/206749096843/"
+      "maps_url": "https://yandex.ru/maps/org/shavarm_ye/206749096843/",
+      "image_info": {
+        "source": "https://unsplash.com/photos/shawarma-on-a-pit-OJCBqSomBWU",
+        "author": "Nathan Dumlao",
+        "photo_date": "2018-11-20",
+        "license": "https://unsplash.com/license",
+        "kind": "illustration",
+        "checked_at": "2026-12-20",
+        "alt": "Иллюстрация: мясо для шаурмы",
+        "note": "Общее фото. Не изображает это заведение или его меню."
+      },
+      "delivery": {
+        "status": "confirmed",
+        "scope": "branch",
+        "source": "https://yandex.ru/maps/org/shavarm_ye/206749096843/",
+        "checked_at": "2026-12-20",
+        "order_url": "https://yandex.ru/maps/org/shavarm_ye/206749096843/",
+        "button_label": "Контакты доставки",
+        "note": "В карточке этого филиала указана доставка. Уточните заказ и условия по телефону из Яндекс.Карт. Оплаты на нашем сайте нет."
+      },
+      "menu_info": {
+        "source": "https://yandex.ru/maps/org/shavarm_ye/206749096843/menu/",
+        "checked_at": "2026-12-20",
+        "source_updated_label": "Давно не обновлялось",
+        "note": "Яндекс.Карты отмечают меню как давно не обновлявшееся. Цифры не переносим, актуальные цены уточняйте в заведении."
+      },
+      "rating_info": {
+        "value": 5.0,
+        "source": "https://yandex.ru/maps/org/shavarm_ye/206749096843/",
+        "checked_at": "2026-12-20",
+        "note": "Снимок опубликованного рейтинга. Текущий рейтинг смотрите в источнике."
+      }
     },
     {
       "id": 10,
@@ -580,8 +864,19 @@ window.PITANIE_DATA = {
         55.715846,
         37.7914
       ],
-      "image": "placeholder.svg",
-      "menu": [],
+      "image": "images/illustration-georgian.jpg",
+      "menu": [
+        {
+          "name": "Сет: 20 хинкали + 5 в подарок",
+          "price": 2400,
+          "status": "confirmed",
+          "source": "https://zizifora.clients.site/",
+          "checked_at": "2026-12-20",
+          "scope": "promotion",
+          "food_type": "food",
+          "valid_until": "2027-01-31"
+        }
+      ],
       "features": [],
       "student_discount": {
         "status": "unknown",
@@ -594,7 +889,7 @@ window.PITANIE_DATA = {
       "category": "Рестораны",
       "verification": {
         "status": "confirmed",
-        "checked_at": "2026-11-08",
+        "checked_at": "2026-12-20",
         "source": "https://zizifora.clients.site/",
         "source_label": "Сайт заведения в Яндекс Бизнесе",
         "note": "В источниках расходится время закрытия: требуется уточнение."
@@ -611,7 +906,38 @@ window.PITANIE_DATA = {
       },
       "coordinate_source": "https://zizifora.clients.site/",
       "coordinate_checked_at": "2026-11-08",
-      "coordinate_note": "Точка здания или организации по источнику, не точный вход в помещение."
+      "coordinate_note": "Точка здания или организации по источнику, не точный вход в помещение.",
+      "image_info": {
+        "source": "https://unsplash.com/photos/khachapuri-and-khinkali-dinner-80V5l40ea4w",
+        "author": "Kristian Kulijanov",
+        "photo_date": "2026-09-27",
+        "license": "https://unsplash.com/license",
+        "kind": "illustration",
+        "checked_at": "2026-12-20",
+        "alt": "Иллюстрация: хачапури и хинкали",
+        "note": "Общее фото. Не изображает это заведение или его меню."
+      },
+      "delivery": {
+        "status": "confirmed",
+        "scope": "branch",
+        "source": "https://zizifora.clients.site/",
+        "checked_at": "2026-12-20",
+        "order_url": "https://zizifora.clients.site/",
+        "button_label": "Меню и контакты ресторана",
+        "note": "Доставка указана в источнике. Зону, стоимость и время уточняйте у заведения перед заказом."
+      },
+      "menu_info": {
+        "source": "https://zizifora.clients.site/",
+        "checked_at": "2026-12-20",
+        "source_updated_label": "Акция до 31.01.2027",
+        "note": "Цена всего сета для компании из опубликованной акции ресторана, не цена порции и не средний чек. Скидка на самовывоз на этот сет не распространяется."
+      },
+      "rating_info": {
+        "value": 4.2,
+        "source": "https://zizifora.clients.site/",
+        "checked_at": "2026-12-20",
+        "note": "Снимок опубликованного рейтинга. Текущий рейтинг смотрите в источнике."
+      }
     },
     {
       "id": 11,
@@ -628,7 +954,7 @@ window.PITANIE_DATA = {
         55.718282,
         37.7956136
       ],
-      "image": "placeholder.svg",
+      "image": "images/illustration-lunch.jpg",
       "menu": [],
       "features": [],
       "inCampus": true,
@@ -643,7 +969,7 @@ window.PITANIE_DATA = {
       "category": "Быстрое питание",
       "verification": {
         "status": "confirmed",
-        "checked_at": "2026-11-08",
+        "checked_at": "2026-12-20",
         "source": "https://www.fa.ru/for-students/support/catering/",
         "source_label": "Финансовый университет"
       },
@@ -659,7 +985,25 @@ window.PITANIE_DATA = {
       },
       "coordinate_source": "https://cofix.global/ru-ru/locations/moscow/",
       "coordinate_checked_at": "2026-11-08",
-      "coordinate_note": "Точка здания или организации по источнику, не точный вход в помещение."
+      "coordinate_note": "Точка здания или организации по источнику, не точный вход в помещение.",
+      "image_info": {
+        "source": "https://unsplash.com/photos/a-bowl-of-rice-and-vegetables-on-a-table-I7VmLWXoMJA",
+        "author": "Rebecca Clarke",
+        "photo_date": "2023-10-19",
+        "license": "https://unsplash.com/license",
+        "kind": "illustration",
+        "checked_at": "2026-12-20",
+        "alt": "Иллюстрация: блюдо с рисом и овощами",
+        "note": "Общее фото еды. Не изображает это заведение или его меню."
+      },
+      "delivery": {
+        "status": "unknown",
+        "scope": null,
+        "source": null,
+        "checked_at": null,
+        "order_url": null,
+        "note": "Возможность доставки из этого места пока не подтверждена."
+      }
     },
     {
       "id": 12,
@@ -676,7 +1020,7 @@ window.PITANIE_DATA = {
         55.718207,
         37.795079
       ],
-      "image": "placeholder.svg",
+      "image": "images/illustration-coffee.jpg",
       "menu": [],
       "features": [],
       "inCampus": true,
@@ -691,7 +1035,7 @@ window.PITANIE_DATA = {
       "category": "Быстрое питание",
       "verification": {
         "status": "confirmed",
-        "checked_at": "2026-11-08",
+        "checked_at": "2026-12-20",
         "source": "https://www.fa.ru/for-students/support/catering/",
         "source_label": "Финансовый университет"
       },
@@ -707,7 +1051,25 @@ window.PITANIE_DATA = {
       },
       "coordinate_source": "https://yandex.ru/maps/213/moscow/house/4_y_veshnyakovskiy_proyezd_4k1/Z04YcQ5lSUIOQFtvfXtweX5jYw==/",
       "coordinate_checked_at": "2026-11-08",
-      "coordinate_note": "Точка здания или организации по источнику, не точный вход в помещение."
+      "coordinate_note": "Точка здания или организации по источнику, не точный вход в помещение.",
+      "image_info": {
+        "source": "https://unsplash.com/photos/cup-of-coffee-keTvQFtMYuc",
+        "author": "Nathan Dumlao",
+        "photo_date": "2018-03-24",
+        "license": "https://unsplash.com/license",
+        "kind": "illustration",
+        "checked_at": "2026-12-20",
+        "alt": "Иллюстрация: кофе",
+        "note": "Общее фото еды. Не изображает это заведение или его меню."
+      },
+      "delivery": {
+        "status": "unknown",
+        "scope": null,
+        "source": null,
+        "checked_at": null,
+        "order_url": null,
+        "note": "Возможность доставки из этого места пока не подтверждена."
+      }
     },
     {
       "id": 13,
@@ -724,7 +1086,7 @@ window.PITANIE_DATA = {
         55.71778,
         37.79242
       ],
-      "image": "placeholder.svg",
+      "image": "images/illustration-market.jpg",
       "menu": [],
       "features": [],
       "student_discount": {
@@ -738,7 +1100,7 @@ window.PITANIE_DATA = {
       "category": "Магазины",
       "verification": {
         "status": "confirmed",
-        "checked_at": "2026-11-09",
+        "checked_at": "2026-12-20",
         "source": "https://yandex.ru/maps/org/super_lenta/52967738788/",
         "source_label": "Яндекс.Карты — карточка конкретного филиала"
       },
@@ -755,7 +1117,32 @@ window.PITANIE_DATA = {
       "coordinate_source": "https://yandex.ru/maps/org/super_lenta/52967738788/",
       "coordinate_checked_at": "2026-11-09",
       "coordinate_note": "Точка организации по Яндекс.Картам; вход в помещение уточняйте на месте.",
-      "maps_url": "https://yandex.ru/maps/org/super_lenta/52967738788/"
+      "maps_url": "https://yandex.ru/maps/org/super_lenta/52967738788/",
+      "image_info": {
+        "source": "https://unsplash.com/photos/vegetables-and-fruits-s285sDw5Ikc",
+        "author": "Iñigo De la Maza",
+        "photo_date": "2019-05-14",
+        "license": "https://unsplash.com/license",
+        "kind": "illustration",
+        "checked_at": "2026-12-20",
+        "alt": "Иллюстрация: продукты на прилавке",
+        "note": "Общее фото еды. Не изображает это заведение или его меню."
+      },
+      "delivery": {
+        "status": "confirmed",
+        "scope": "branch",
+        "source": "https://yandex.ru/maps/org/super_lenta/52967738788/",
+        "checked_at": "2026-12-20",
+        "order_url": "https://lenta.com/",
+        "button_label": "Перейти в Ленту",
+        "note": "В карточке магазина указана доставка. На сайте Ленты укажите адрес: доступный магазин, ассортимент и условия сервис определяет отдельно."
+      },
+      "rating_info": {
+        "value": 4.2,
+        "source": "https://yandex.ru/maps/org/super_lenta/52967738788/",
+        "checked_at": "2026-12-20",
+        "note": "Снимок опубликованного рейтинга. Текущий рейтинг смотрите в источнике."
+      }
     }
   ],
   "checked_at": "2026-11-09",
@@ -806,5 +1193,51 @@ window.PITANIE_DATA = {
       "operation_status": "permanently_closed",
       "excluded_reason": "В Яндекс.Картах: «Больше не работает»."
     }
-  ]
+  ],
+  "demo_student_offers": [
+    {
+      "id": "demo-coffee",
+      "title": "Кофе перед первой парой",
+      "value": "−10%",
+      "category": "Кофейни",
+      "details": "Пример: скидка на напиток при предъявлении студенческого билета до 12:00. Условия придуманы только для показа интерфейса.",
+      "status": "demo"
+    },
+    {
+      "id": "demo-lunch",
+      "title": "Обед между парами",
+      "value": "−15%",
+      "category": "Горячая еда",
+      "details": "Пример: скидка на блюдо с 12:00 до 16:00 по студенческому билету. Предложение ещё не согласовано с заведениями.",
+      "status": "demo"
+    },
+    {
+      "id": "demo-friends",
+      "title": "Перекус с одногруппником",
+      "value": "2 + 1",
+      "category": "Перекус",
+      "details": "Пример: третий напиток к двум заказам в подарок по студенческому билету. Это демонстрация будущей акции.",
+      "status": "demo"
+    }
+  ],
+  "public_offers": [
+    {
+      "id": "zizifora-pickup",
+      "place_id": 10,
+      "title": "Самовывоз в «Зизифоре»",
+      "value": "−20%",
+      "audience": "Для всех гостей",
+      "details": "Ресторан публикует скидку 20% на заказ еды навынос. Перед заказом уточните состав и исключения у ресторана. Не заявлена как студенческая.",
+      "source": "https://zizifora.clients.site/",
+      "checked_at": "2026-12-20",
+      "valid_from": "2026-04-16",
+      "valid_until": "2027-07-31",
+      "status": "confirmed"
+    }
+  ],
+  "release": {
+    "version": "1.0.0",
+    "prepared_at": "2026-12-20",
+    "note": "Учебный MVP. Доставка открывается на внешних сервисах. Демонстрационные скидки не действуют."
+  }
 };

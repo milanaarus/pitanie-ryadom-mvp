@@ -8,7 +8,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <meta name="description" content="Фишка: питание рядом с корпусом Финуниверситета. Карта, меню, избранное, предложения и доставка.">
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="final.css">
 
 </head>
 <body>
@@ -76,10 +78,11 @@
             </button>
 
             <div class="sidebar-divider"></div>
+            <button class="sidebar-item" onclick="sidebarAction('offers')"><span>Скидки и предложения</span></button><button class="sidebar-item" onclick="sidebarAction('delivery')"><span>Доставка</span></button>
         </nav>
 
         <div class="sidebar-footer">
-            <div class="sidebar-footer-text">Проверка источников: 09.11.2026</div>
+            <div class="sidebar-footer-text">Обновлено: 20.12.2026</div>
             <div class="sidebar-footer-text small">В каталоге 12 мест с подтверждёнными адресами</div>
         </div>
     </aside>
@@ -134,15 +137,47 @@
         <div class="notif-list" id="notifList"></div>
     </div>
 
+    <div class="container">
+
+        <section class="student-hero" aria-labelledby="heroTitle">
+          <div class="hero-copy"><span class="eyebrow">Фишка · навигатор студента</span><h2 id="heroTitle">Между парами<br>есть время поесть</h2><p>Выбери место рядом с корпусом, проверь меню и построй маршрут. Всё нужное для перерыва — на одном экране.</p><div class="hero-actions"><a class="primary-button" href="#catalog">Найти, где поесть</a><a href="#offers">Скидки и предложения</a></div></div>
+          <div class="hero-story"><span class="story-index">Твой перерыв</span><div><b>01</b><span>Найди еду рядом с корпусом</span></div><div><b>02</b><span>Сравни меню и условия</span></div><div><b>03</b><span>Иди пешком или проверь доставку</span></div><p>12 мест у 4-го Вешняковского проезда</p></div>
+        </section>
+        <nav class="section-nav" aria-label="Разделы сайта"><a href="#catalog">Карта и заведения</a><a href="#offers">Предложения студентам</a><a href="#delivery">Доставка</a><a href="defense/">О проекте для защиты ↗</a></nav>
+        <div class="catalog-intro" id="catalog"><h2>Где поесть рядом</h2><p>Указанные цены относятся к конкретным позициям меню. Расписание и доступность могут меняться.</p></div>
+        <!-- ОСНОВНАЯ СЕТКА -->
+        <div class="main-grid">
+
+            <!-- ЛЕВАЯ КОЛОНКА -->
+            <div class="left-col">
+
+                <div id="map" aria-label="Яндекс.Карты"><div class="map-message" role="status">Подключаем Яндекс.Карты…</div></div><p class="map-caption" id="mapCaption">Подтверждённые точки зданий. Точный вход уточняйте на месте.</p>
+                <details class="campus-section campus-details" id="campusDetails"><summary>Питание в кампусе <span>3 места</span></summary><div class="campus-list" id="campusList"></div></details>
+                <!-- БЛЮДА -->
+                <!-- ЛУЧШЕЕ РЯДОМ -->
+                <section class="dishes">
+                    <h3 class="section-title">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0198AF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: -3px; margin-right: 6px;">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                        </svg>
+                        Проверенные адреса
+                    </h3>
+                    <div class="dishes-grid" id="topRated"></div>
+                </section>
+            </div>
+
+            <!-- ПРАВАЯ КОЛОНКА -->
+            <div class="right-col">
     <!-- ПОИСК -->
-    <div class="search-panel" id="searchPanel">
+    <div class="search-panel open" id="searchPanel">
         <div class="search-bar">
             <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <circle cx="11" cy="11" r="8"/>
                 <line x1="21" y1="21" x2="16.65" y2="16.65"/>
             </svg>
             <input
-                type="text"
+                aria-label="Поиск заведений"
+                type="search"
                 id="searchInput"
                 placeholder="Найти кафе, столовую, магазин..."
                 autocomplete="off"
@@ -162,93 +197,7 @@
         </div>
     </div>
 
-    <div class="container">
 
-        <!-- HERO -->
-        <section class="hero">
-            <div class="hero-card">
-                <button class="hero-chevron" aria-label="Свернуть">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                        <polyline points="6 9 12 15 18 9"/>
-                    </svg>
-                </button>
-                <h2>Питание рядом</h2>
-                <div class="hero-row">
-                    <span class="hero-star">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="#f59e0b">
-                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
-                        </svg>
-                    </span>
-                    <span>Навигатор студента</span>
-                </div>
-                <div class="hero-row">
-                    <span class="hero-pin">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
-                            <circle cx="12" cy="10" r="3"/>
-                        </svg>
-                    </span>
-                    <span>Учебный проект студентов Финуниверситета</span>
-                </div>
-            </div>
-
-            <div class="hero-green">
-                <div class="hero-green-row">
-                    <span class="hero-arrow">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0198AF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                            <line x1="5" y1="12" x2="19" y2="12"/>
-                            <polyline points="12 5 19 12 12 19"/>
-                        </svg>
-                    </span>
-                    <span class="hero-green-text">Найди, где вкусно и недорого поесть рядом с университетом</span>
-                    <span class="hero-count">12 мест · все адреса подтверждены</span>
-                </div>
-
-                <div class="hero-badge">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
-                        <path d="M12 2L21 7v10l-9 5-9-5V7z"/>
-                        <circle cx="12" cy="12" r="3"/>
-                    </svg>
-                    <span>Фишка</span>
-                </div>
-            </div>
-        </section>
-
-        <!-- ОСНОВНАЯ СЕТКА -->
-        <div class="main-grid">
-
-            <!-- ЛЕВАЯ КОЛОНКА -->
-            <div class="left-col">
-
-                <!-- СЕКЦИЯ "ПИТАНИЕ В КАМПУСЕ" -->
-                <section class="campus-section">
-                    <h3 class="section-title">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0198AF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: -3px; margin-right: 6px;">
-                            <path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/>
-                        </svg>
-                        Питание в кампусе
-                    </h3>
-                    <div class="campus-list" id="campusList"></div>
-                </section>
-
-                <!-- КАРТА -->
-                <div id="map" aria-label="Яндекс.Карты"><div class="map-message" role="status">Подключаем Яндекс.Карты…</div></div><p class="map-caption" id="mapCaption">На карте — подтверждённые адреса и координаты зданий. Точный вход уточняйте на месте.</p>
-
-                <!-- БЛЮДА -->
-                <!-- ЛУЧШЕЕ РЯДОМ -->
-                <section class="dishes">
-                    <h3 class="section-title">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: -3px; margin-right: 6px;">
-                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
-                        </svg>
-                        Проверенные адреса
-                    </h3>
-                    <div class="dishes-grid" id="topRated"></div>
-                </section>
-            </div>
-
-            <!-- ПРАВАЯ КОЛОНКА -->
-            <div class="right-col">
 
                 <!-- ФИЛЬТРЫ -->
                 <div class="filters" id="filters">
@@ -263,7 +212,7 @@
                         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                             <circle cx="12" cy="12" r="10"/><path d="M12 6v12M8 10h8M8 14h8"/>
                         </svg>
-                        До 150 ₽
+                        Блюда до 500 ₽
                     </button>
                     <button class="filter-btn" data-filter="verified">
                         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -271,7 +220,7 @@
                         </svg>
                         Проверенные адреса
                     </button>
-                    <button class="filter-btn" data-filter="student">Скидки студентам</button>
+                    <button class="filter-btn" data-filter="student">Скидки студентам</button><button class="filter-btn" data-filter="delivery">Есть доставка</button>
                     <button class="filter-btn export-btn" onclick="exportCSV()">
                         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
@@ -294,7 +243,7 @@
                     <div class="places-header">
                         <h3 class="section-title" style="padding: 0;">Рядом с университетом</h3>
                         <div class="places-controls">
-                            <span class="results-count" id="resultsCount">0 мест</span>
+                            <span class="results-count" id="resultsCount" role="status" aria-live="polite">0 мест</span>
                             <div class="sort-dropdown">
                                 <button class="sort-btn" onclick="toggleSort()" aria-label="Сортировка">
                                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -319,6 +268,12 @@
 
         </div>
     </div>
+
+
+    <section class="feature-section" id="offers" aria-labelledby="offersTitle"><div class="feature-heading"><div><span class="eyebrow">На студенческий бюджет</span><h2 id="offersTitle">Скидки и предложения</h2></div><div class="segmented" aria-label="Тип предложений"><button class="active" data-offer-mode="demo" aria-pressed="true" onclick="setOfferMode('demo')">Примеры для MVP</button><button data-offer-mode="real" aria-pressed="false" onclick="setOfferMode('real')">Реальные акции</button></div></div><p class="panel-intro" id="offersDescription"></p><div class="offer-grid" id="offerCards"></div><p class="panel-footnote">Фильтр «Скидки студентам» учитывает только подтверждённые студенческие акции. Примеры в него не попадают.</p></section>
+    <section class="feature-section delivery-section" id="delivery" aria-labelledby="deliveryTitle"><div class="feature-heading"><div><span class="eyebrow">Если хочется остаться в корпусе</span><h2 id="deliveryTitle">Проверить доставку</h2></div><span class="outline-label">Заказ на стороне заведения</span></div><p class="panel-intro">Выбери заведение и открой его меню, контакты или сервис заказа. Укажи адрес: зона, цена и время доставки определяются там. Передачу у корпуса согласуй с курьером.</p><div class="delivery-grid" id="deliveryCards"></div></section>
+    <section class="trust-strip"><h2>Понятно, откуда информация</h2><p>У проверенных адресов, цен и условий есть источник и дата. Если сведений нет, мы прямо пишем об этом. Подпись «иллюстрация» означает общее фото еды, а не фотографию заведения.</p><a href="defense/#next">Что проверим дальше ↗</a></section>
+    <footer class="site-footer"><div><strong>Фишка</strong><p>Питание рядом: навигатор студента</p></div><p>Учебный проект студентов.<br>Не официальный сервис Финансового университета.</p><a href="defense/">Материалы защиты ↗</a></footer>
 
     <!-- МОДАЛЬНОЕ ОКНО -->
     <div class="modal-overlay" id="modal" onclick="closeModal(event)">
