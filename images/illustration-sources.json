@@ -1,0 +1,67 @@
+[
+  {
+    "name": "coffee",
+    "source": "https://unsplash.com/photos/cup-of-coffee-keTvQFtMYuc",
+    "author": "Nathan Dumlao",
+    "photo_date": "2018-03-24",
+    "license": "https://unsplash.com/license"
+  },
+  {
+    "name": "lunch",
+    "source": "https://unsplash.com/photos/a-bowl-of-rice-and-vegetables-on-a-table-I7VmLWXoMJA",
+    "author": "Rebecca Clarke",
+    "photo_date": "2023-10-19",
+    "license": "https://unsplash.com/license"
+  },
+  {
+    "name": "market",
+    "source": "https://unsplash.com/photos/vegetables-and-fruits-s285sDw5Ikc",
+    "author": "Iñigo De la Maza",
+    "photo_date": "2019-05-14",
+    "license": "https://unsplash.com/license"
+  },
+  {
+    "name": "shawarma",
+    "source": "https://unsplash.com/photos/shawarma-on-a-pit-OJCBqSomBWU",
+    "author": "Nathan Dumlao",
+    "photo_date": "2018-11-20",
+    "license": "https://unsplash.com/license",
+    "kind": "illustration",
+    "checked_at": "2026-12-20",
+    "alt": "Иллюстрация: мясо для шаурмы",
+    "note": "Общее фото. Не изображает это заведение или его меню."
+  },
+  {
+    "name": "georgian",
+    "source": "https://unsplash.com/photos/khachapuri-and-khinkali-dinner-80V5l40ea4w",
+    "author": "Kristian Kulijanov",
+    "photo_date": "2026-09-27",
+    "license": "https://unsplash.com/license",
+    "kind": "illustration",
+    "checked_at": "2026-12-20",
+    "alt": "Иллюстрация: хачапури и хинкали",
+    "note": "Общее фото. Не изображает это заведение или его меню."
+  },
+  {
+    "name": "cafe",
+    "source": "https://unsplash.com/photos/interior-of-a-coffee-shop-tKN1WXrzQ3s",
+    "author": "daan evers",
+    "photo_date": "2019-04-01",
+    "license": "https://unsplash.com/license",
+    "kind": "illustration",
+    "checked_at": "2026-12-20",
+    "alt": "Иллюстрация: интерьер кафе",
+    "note": "Общее фото. Не изображает это заведение или его меню."
+  },
+  {
+    "name": "burger",
+    "source": "https://unsplash.com/photos/hamburger-with-patty-uhgJYtrO3fY",
+    "author": "amirali mirhashemian",
+    "photo_date": "2019-12-20",
+    "license": "https://unsplash.com/license",
+    "kind": "illustration",
+    "checked_at": "2026-12-20",
+    "alt": "Иллюстрация: бургер",
+    "note": "Общее фото еды. Не изображает блюдо этого заведения."
+  }
+]
