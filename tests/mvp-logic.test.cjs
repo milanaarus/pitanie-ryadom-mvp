@@ -36,11 +36,11 @@ test('L02: search and favourites filter work together',()=>{
  const x=setup({stored:'[1,2]'});x.run("searchQuery='Roll';applyFilter('favorites')");assert.deepEqual(plain(x.run('filteredPlaces.map(p=>p.id)')),[2]);
  x.run("searchQuery='Cofix';applyFilter('verified')");assert.deepEqual(plain(x.run('filteredPlaces.map(p=>p.id)')),[1]);
 });
-test('L03: budget filter accepts a verified meal, not coffee or average bill',()=>{
+test('L03: budget filter accepts verified food up to 500, not drinks or average bill',()=>{
  const data=structuredClone(original);const price=(kind,amount)=>({status:'confirmed',kind,amount,source:'https://example.test/branch-menu',checked_at:'2026-12-06'});
- data.places[0].price=price('item',100);data.places[1].price=price('meal',120);data.places[2].price=price('average',100);data.places[3].price=price('meal',180);
+ data.places.forEach(p=>p.price={status:'unknown',amount:null});data.places[0].price={...price('item',100),food_type:'drink'};data.places[1].price=price('meal',500);data.places[2].price=price('average',100);data.places[3].price=price('meal',501);
  const x=setup({data});x.run("applyFilter('cheap')");assert.deepEqual(plain(x.run('filteredPlaces.map(p=>p.id)')),[2]);
- const y=setup();y.run("applyFilter('cheap')");assert.equal(y.run('filteredPlaces.length'),0);assert.match(y.get('placesList').innerHTML,/Нет подтверждённых вариантов/);
+ const y=setup();y.run("applyFilter('cheap')");assert.deepEqual(plain(y.run('filteredPlaces.map(p=>p.id)')),[3]);y.run("searchQuery='Cofix';render()");assert.equal(y.run('filteredPlaces.length'),0);assert.match(y.get('placesList').innerHTML,/Нет подтверждённых блюд/);
 });
 test('L04: discount filter excludes unknown, absent and expired offers',()=>{
  const data=structuredClone(original);data.places[0].student_discount={status:'confirmed',details:'Учебный пример, не реальная акция',source:'https://example.test/discount',checked_at:'2026-12-06',valid_until:'2099-12-31',student_card_required:true};
@@ -73,7 +73,7 @@ test('L07: comparison requires two items and limits selection to three',()=>{
 });
 test('L08: sorting uses names and puts unknown prices after verified prices',()=>{
  const x=setup();x.run('render()');const names=plain(x.run('filteredPlaces.map(p=>p.name)'));assert.deepEqual(names,[...names].sort((a,b)=>a.localeCompare(b,'ru')));
- x.run("allPlaces.forEach(p=>p.price={status:'unknown',amount:null});allPlaces[0].price={status:'confirmed',amount:200};allPlaces[1].price={status:'confirmed',amount:100};currentSort='price';render()");assert.deepEqual(plain(x.run('filteredPlaces.slice(0,2).map(p=>p.id)')),[2,1]);
+ x.run("allPlaces.forEach(p=>p.price={status:'unknown',amount:null});allPlaces[0].price={status:'confirmed',amount:200,source:'https://example.test',checked_at:'2026-12-20'};allPlaces[1].price={status:'confirmed',amount:100,source:'https://example.test',checked_at:'2026-12-20'};currentSort='price';render()");assert.deepEqual(plain(x.run('filteredPlaces.slice(0,2).map(p=>p.id)')),[2,1]);
 });
 test('L09: route contains selected address and pedestrian mode',()=>{
  const x=setup();const url=new URL(x.run('routeUrl(allPlaces.find(p=>p.id===5))'));assert.equal(url.hostname,'yandex.ru');assert.equal(url.searchParams.get('rtt'),'pd');assert.match(url.searchParams.get('rtext'),/Рязанский проспект, 44/);
@@ -95,6 +95,12 @@ test('L12: labels separate average bill/minimum price and CSV escapes formulas',
  const x=setup();assert.match(x.run("priceLabel({price:{status:'confirmed',kind:'average',amount:500,source:'https://example.test',checked_at:'2026-12-06'}})"),/^Средний чек/);
  assert.match(x.run("priceLabel({price:{status:'confirmed',kind:'minimum',amount:100,source:'https://example.test',checked_at:'2026-12-06'}})"),/^От/);
  assert.equal(x.run("priceLabel({price:{status:'confirmed',kind:'meal',amount:100,source:null,checked_at:null}})"),'Цены уточняются');
- assert.match(x.run("priceLabel(allPlaces.find(p=>p.id===2))"),/^В доставке: 405/);assert.match(x.run("priceLabel(allPlaces.find(p=>p.id===6))"),/^Эспрессо: 150/);
+ assert.match(x.run("priceLabel(allPlaces.find(p=>p.id===3))"),/^ЛанчБаскет 5 за 250: 250/);assert.equal(x.run("priceLabel(allPlaces.find(p=>p.id===6))"),'Цены уточняются');assert.match(x.run("priceLabel({price:{status:'confirmed',kind:'item',amount:405,scope:'delivery',source:'https://example.test',checked_at:'2026-12-20'}})"),/^В доставке: 405/);
  assert.equal(x.run("esc('<script>')"),'&lt;script&gt;');assert.equal(x.run("sourceLink('javascript:alert(1)','Источник')"),'');assert.equal(x.run("csv('=2+2')"),'"\'=2+2"');
 });
+
+test('L13: demo offers cannot enter the confirmed student discount filter',()=>{const x=setup();x.run("renderStudentPanels();applyFilter('student')");assert.equal(x.run('filteredPlaces.length'),0);assert.match(x.get('offerCards').innerHTML,/Пример · не действует/);x.run("showDemoOffer('demo-coffee')");assert.match(x.get('modalContent').innerHTML,/Скидка не действует/);});
+test('L14: real offers exclude expired and future promotions',()=>{const x=setup();assert.equal(x.run("offerValid({status:'confirmed',source:'https://example.test',checked_at:'2026-12-20',valid_until:'2000-01-01'})"),false);assert.equal(x.run("offerValid({status:'confirmed',source:'https://example.test',checked_at:'2026-12-20',valid_from:'2099-01-01',valid_until:'2099-02-01'})"),false);x.run("setOfferMode('real')");assert.match(x.get('offerCards').innerHTML,/Для всех гостей/);assert.doesNotMatch(x.get('offerCards').innerHTML,/Пример · не действует/);});
+test('L15: delivery filter uses only branch evidence and composes with search',()=>{const x=setup();x.run("applyFilter('delivery')");assert.deepEqual(plain(x.run('filteredPlaces.map(p=>p.id).sort((a,b)=>a-b)')),[2,3,9,10,13]);x.run("searchQuery='Roll';render()");assert.deepEqual(plain(x.run('filteredPlaces.map(p=>p.id)')),[2]);x.run('renderStudentPanels()');assert.match(x.get('deliveryCards').innerHTML,/Доставка сервиса сети/);assert.match(x.get('deliveryCards').innerHTML,/target="_blank" rel="noopener noreferrer"/);});
+test('L16: unsafe delivery links and missing evidence never become buttons',()=>{const x=setup();assert.equal(x.run("deliveryValid({delivery:{status:'confirmed',scope:'branch',source:'https://example.test',checked_at:'2026-12-20',order_url:'javascript:alert(1)'}})"),false);assert.match(x.run("deliveryDetails({delivery:{status:'unknown'}})"),/Информации о доставке пока нет/);});
+test('L17: cards visibly identify generic images and preserve venue identity',()=>{const x=setup();assert.match(x.run('card(allPlaces.find(p=>p.id===4))'),/Фото: иллюстрация/);x.run('openModal(4)');assert.match(x.get('modalContent').innerHTML,/не фото этого заведения/);assert.match(x.get('modalContent').innerHTML,/75Б/);});
