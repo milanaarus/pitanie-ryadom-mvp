@@ -1,0 +1,173 @@
+Node.js v24.22.3. Local run 2026-12-20.
+TAP version 13
+# Subtest: data.js and data.json contain the same catalogue
+ok 1 - data.js and data.json contain the same catalogue
+  ---
+  duration_ms: 12.325
+  type: 'test'
+  ...
+# Subtest: active places have unique IDs and traceable addresses
+ok 2 - active places have unique IDs and traceable addresses
+  ---
+  duration_ms: 1.8314
+  type: 'test'
+  ...
+# Subtest: map points contain valid latitude and longitude
+ok 3 - map points contain valid latitude and longitude
+  ---
+  duration_ms: 1.1216
+  type: 'test'
+  ...
+# Subtest: closed places are excluded from the active catalogue
+ok 4 - closed places are excluded from the active catalogue
+  ---
+  duration_ms: 0.8308
+  type: 'test'
+  ...
+# Subtest: confirmed prices and menu items require evidence
+ok 5 - confirmed prices and menu items require evidence
+  ---
+  duration_ms: 0.9485
+  type: 'test'
+  ...
+# Subtest: discount statements require the appropriate evidence
+ok 6 - discount statements require the appropriate evidence
+  ---
+  duration_ms: 0.6722
+  type: 'test'
+  ...
+# Subtest: photos have local files, attribution and an honest illustration label
+ok 7 - photos have local files, attribution and an honest illustration label
+  ---
+  duration_ms: 8.8464
+  type: 'test'
+  ...
+# Subtest: demo discounts are separated from real venue discounts
+ok 8 - demo discounts are separated from real venue discounts
+  ---
+  duration_ms: 0.8412
+  type: 'test'
+  ...
+# Subtest: delivery evidence separates branch and network availability
+ok 9 - delivery evidence separates branch and network availability
+  ---
+  duration_ms: 0.9588
+  type: 'test'
+  ...
+# Subtest: public offers have dates and do not claim a student-only benefit
+ok 10 - public offers have dates and do not claim a student-only benefit
+  ---
+  duration_ms: 1.2244
+  type: 'test'
+  ...
+# Subtest: L01: search by name/address ignores letter case and handles empty results
+ok 11 - L01: search by name/address ignores letter case and handles empty results
+  ---
+  duration_ms: 130.3536
+  type: 'test'
+  ...
+# Subtest: L02: search and favourites filter work together
+ok 12 - L02: search and favourites filter work together
+  ---
+  duration_ms: 9.0718
+  type: 'test'
+  ...
+# Subtest: L03: budget filter accepts verified food up to 500, not drinks or average bill
+ok 13 - L03: budget filter accepts verified food up to 500, not drinks or average bill
+  ---
+  duration_ms: 13.9061
+  type: 'test'
+  ...
+# Subtest: L04: discount filter excludes unknown, absent and expired offers
+ok 14 - L04: discount filter excludes unknown, absent and expired offers
+  ---
+  duration_ms: 13.9728
+  type: 'test'
+  ...
+# Subtest: L05: hours use Moscow time and preserve unknown schedules
+ok 15 - L05: hours use Moscow time and preserve unknown schedules
+  ---
+  duration_ms: 8.5665
+  type: 'test'
+  ...
+# Subtest: L06: favourites survive reload and bad or unavailable storage
+ok 16 - L06: favourites survive reload and bad or unavailable storage
+  ---
+  duration_ms: 49.8476
+  type: 'test'
+  ...
+# Subtest: L07: comparison requires two items and limits selection to three
+ok 17 - L07: comparison requires two items and limits selection to three
+  ---
+  duration_ms: 83.2033
+  type: 'test'
+  ...
+# Subtest: L08: sorting uses names and puts unknown prices after verified prices
+ok 18 - L08: sorting uses names and puts unknown prices after verified prices
+  ---
+  duration_ms: 20.5315
+  type: 'test'
+  ...
+# Subtest: L09: route contains selected address and pedestrian mode
+ok 19 - L09: route contains selected address and pedestrian mode
+  ---
+  duration_ms: 6.3075
+  type: 'test'
+  ...
+# Subtest: L10: map markers follow filtered places and open the correct card
+ok 20 - L10: map markers follow filtered places and open the correct card
+  ---
+  duration_ms: 22.2407
+  type: 'test'
+  ...
+# Subtest: L11: missing map key shows an error while catalogue still works
+ok 21 - L11: missing map key shows an error while catalogue still works
+  ---
+  duration_ms: 15.8325
+  type: 'test'
+  ...
+# Subtest: L12: labels separate average bill/minimum price and CSV escapes formulas
+ok 22 - L12: labels separate average bill/minimum price and CSV escapes formulas
+  ---
+  duration_ms: 8.7775
+  type: 'test'
+  ...
+# Subtest: L13: demo offers cannot enter the confirmed student discount filter
+ok 23 - L13: demo offers cannot enter the confirmed student discount filter
+  ---
+  duration_ms: 8.197
+  type: 'test'
+  ...
+# Subtest: L14: real offers exclude expired and future promotions
+ok 24 - L14: real offers exclude expired and future promotions
+  ---
+  duration_ms: 8.902
+  type: 'test'
+  ...
+# Subtest: L15: delivery filter uses only branch evidence and composes with search
+ok 25 - L15: delivery filter uses only branch evidence and composes with search
+  ---
+  duration_ms: 15.3486
+  type: 'test'
+  ...
+# Subtest: L16: unsafe delivery links and missing evidence never become buttons
+ok 26 - L16: unsafe delivery links and missing evidence never become buttons
+  ---
+  duration_ms: 6.4888
+  type: 'test'
+  ...
+# Subtest: L17: cards visibly identify generic images and preserve venue identity
+ok 27 - L17: cards visibly identify generic images and preserve venue identity
+  ---
+  duration_ms: 10.2036
+  type: 'test'
+  ...
+1..27
+# tests 27
+# suites 0
+# pass 27
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 958.57

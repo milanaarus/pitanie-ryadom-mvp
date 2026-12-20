@@ -1,0 +1,97 @@
+[
+  {
+    "id": 3,
+    "minutes": 2,
+    "meters": 207,
+    "source": "https://yandex.ru/maps/?rtext=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%204-%D0%B9%20%D0%92%D0%B5%D1%88%D0%BD%D1%8F%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D1%80%D0%BE%D0%B5%D0%B7%D0%B4%2C%204%2C%20%D1%81%D1%82%D1%80.%203~%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%A0%D1%8F%D0%B7%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%2C%2075%2C%20%D0%BA%D0%BE%D1%80%D0%BF.%203&rtt=pd",
+    "checked_at": "2026-12-20"
+  },
+  {
+    "id": 2,
+    "name": "Roll X",
+    "routes": [
+      "3 мин225 мПосмотреть подробнееИсправить"
+    ],
+    "source": "https://yandex.ru/maps/?rtext=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%204-%D0%B9%20%D0%92%D0%B5%D1%88%D0%BD%D1%8F%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D1%80%D0%BE%D0%B5%D0%B7%D0%B4%2C%204%2C%20%D1%81%D1%82%D1%80.%203~%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%A0%D1%8F%D0%B7%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%2C%2075%2C%20%D0%BA%D0%BE%D1%80%D0%BF.%202&rtt=pd",
+    "checked_at": "2026-12-20",
+    "minutes": 3,
+    "meters": 225
+  },
+  {
+    "id": 4,
+    "name": "ВкусВилл",
+    "routes": [
+      "3 мин251 мПосмотреть подробнееИсправить"
+    ],
+    "source": "https://yandex.ru/maps/?rtext=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%204-%D0%B9%20%D0%92%D0%B5%D1%88%D0%BD%D1%8F%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D1%80%D0%BE%D0%B5%D0%B7%D0%B4%2C%204%2C%20%D1%81%D1%82%D1%80.%203~%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%A0%D1%8F%D0%B7%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%2C%2075%D0%91%2C%20%D1%81%D1%82%D1%80.%202%2C%20%D1%8D%D1%82%D0%B0%D0%B6%201&rtt=pd",
+    "checked_at": "2026-12-20",
+    "minutes": 3,
+    "meters": 251
+  },
+  {
+    "id": 5,
+    "name": "Чилл Пилл Кофе",
+    "routes": [
+      "7 мин580 м2Посмотреть подробнееИсправить"
+    ],
+    "source": "https://yandex.ru/maps/?rtext=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%204-%D0%B9%20%D0%92%D0%B5%D1%88%D0%BD%D1%8F%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D1%80%D0%BE%D0%B5%D0%B7%D0%B4%2C%204%2C%20%D1%81%D1%82%D1%80.%203~%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%A0%D1%8F%D0%B7%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%2C%2044%2C%20%D1%8D%D1%82%D0%B0%D0%B6%201&rtt=pd",
+    "checked_at": "2026-12-20",
+    "minutes": 7,
+    "meters": 580
+  },
+  {
+    "id": 6,
+    "name": "Кофе 20/21",
+    "routes": [
+      "6 мин550 м2Посмотреть подробнееИсправить"
+    ],
+    "source": "https://yandex.ru/maps/?rtext=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%204-%D0%B9%20%D0%92%D0%B5%D1%88%D0%BD%D1%8F%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D1%80%D0%BE%D0%B5%D0%B7%D0%B4%2C%204%2C%20%D1%81%D1%82%D1%80.%203~%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%A0%D1%8F%D0%B7%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%2C%2046%2C%20%D0%BA%D0%BE%D1%80%D0%BF.%203&rtt=pd",
+    "checked_at": "2026-12-20",
+    "minutes": 6,
+    "meters": 550
+  },
+  {
+    "id": 7,
+    "name": "Чайхана Аура",
+    "routes": [
+      "5 мин390 мПосмотреть подробнееИсправить"
+    ],
+    "source": "https://yandex.ru/maps/?rtext=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%204-%D0%B9%20%D0%92%D0%B5%D1%88%D0%BD%D1%8F%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D1%80%D0%BE%D0%B5%D0%B7%D0%B4%2C%204%2C%20%D1%81%D1%82%D1%80.%203~%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%A0%D1%8F%D0%B7%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%2C%2046%2C%20%D0%BA%D0%BE%D1%80%D0%BF.%206&rtt=pd",
+    "checked_at": "2026-12-20",
+    "minutes": 5,
+    "meters": 390
+  },
+  {
+    "id": 9,
+    "name": "Шаварм’е",
+    "routes": [
+      "7 мин630 м2Посмотреть подробнееИсправить"
+    ],
+    "source": "https://yandex.ru/maps/?rtext=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%204-%D0%B9%20%D0%92%D0%B5%D1%88%D0%BD%D1%8F%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D1%80%D0%BE%D0%B5%D0%B7%D0%B4%2C%204%2C%20%D1%81%D1%82%D1%80.%203~%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%201-%D1%8F%20%D0%9D%D0%BE%D0%B2%D0%BE%D0%BA%D1%83%D0%B7%D1%8C%D0%BC%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%2021%2C%20%D0%BA%D0%BE%D1%80%D0%BF.%202&rtt=pd",
+    "checked_at": "2026-12-20",
+    "minutes": 7,
+    "meters": 630
+  },
+  {
+    "id": 10,
+    "name": "Зизифора",
+    "routes": [
+      "7 мин580 м2Посмотреть подробнееИсправить"
+    ],
+    "source": "https://yandex.ru/maps/?rtext=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%204-%D0%B9%20%D0%92%D0%B5%D1%88%D0%BD%D1%8F%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D1%80%D0%BE%D0%B5%D0%B7%D0%B4%2C%204%2C%20%D1%81%D1%82%D1%80.%203~%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%97%D0%B5%D0%BB%D0%B5%D0%BD%D0%BE%D0%B4%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%203%2C%20%D0%BA%D0%BE%D1%80%D0%BF.%202&rtt=pd",
+    "checked_at": "2026-12-20",
+    "minutes": 7,
+    "meters": 580
+  },
+  {
+    "id": 13,
+    "name": "Супер Лента",
+    "routes": [
+      "5 мин460 мПосмотреть подробнееИсправить"
+    ],
+    "source": "https://yandex.ru/maps/?rtext=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%204-%D0%B9%20%D0%92%D0%B5%D1%88%D0%BD%D1%8F%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D1%80%D0%BE%D0%B5%D0%B7%D0%B4%2C%204%2C%20%D1%81%D1%82%D1%80.%203~%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%2C%20%D0%A0%D1%8F%D0%B7%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82%2C%2075%2C%20%D1%81%D1%82%D1%80.%201&rtt=pd",
+    "checked_at": "2026-12-20",
+    "minutes": 5,
+    "meters": 460
+  }
+]
